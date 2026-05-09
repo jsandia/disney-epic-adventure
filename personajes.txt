@@ -1,0 +1,16 @@
+# NOMBRE,PELICULA,ROL,HP,ATK,DEF
+HERCULES,Hercules,Ataque,50,25,10
+MAUI,Moana,Ataque,45,28,8
+ELSA,Frozen,Ataque,43,30,7
+STITCH,Lilo & Stitch,Ataque,53,24,9
+BUZZ LIGHTYEAR,Toy Story,Ataque,48,22,12
+SULLEY,Monsters Inc,Defensa,70,12,20
+BAYMAX,Big Hero 6,Defensa,80,8,25
+WALL-E,WALL-E,Defensa,75,10,22
+WOODY,Toy Story,Defensa,65,14,19
+URSULA,La Sirenita,Defensa,73,11,21
+MULAN,Mulan,Balanceado,55,18,15
+SIMBA,El Rey Leon,Balanceado,58,20,13
+MERIDA,Valiente,Balanceado,60,17,16
+RAPUNZEL,Enredados,Balanceado,58,15,17
+RAYO MCQUEEN,Cars,Balanceado,63,16,18

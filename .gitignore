@@ -1,0 +1,11 @@
+# Archivos generados automáticamente por Python — no necesitan subirse
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Archivos ocultos de macOS — no tienen nada que ver con el proyecto
+.DS_Store
+imagenes/.DS_Store
+
+# Configuración local de herramientas de desarrollo
+.claude/
